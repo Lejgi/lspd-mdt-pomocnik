@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.3.0",
+    "date": "2026-11-29",
+    "notes": [
+      "Šablony hlášení – jedním klikem předvyplníš scénář, úkony i kostru textu (karta Průběh)",
+      "Přehlednější kontrola před odesláním – nahoře vidíš, co ještě chybí",
+      "Kalkulačka: oblíbené balíčky přestupků – ulož si častou sadu a načti ji jedním klikem",
+      "Export hlášení do PDF (tlačítko PDF ve výstupu)"
+    ]
+  },
+  {
     "version": "1.2.5",
     "date": "2026-11-26",
     "notes": [

@@ -1,7 +1,10 @@
 {
-  "version": "1.2.5",
+  "version": "1.3.0",
   "notes": [
-    "Oprava: při výběru policistů se seznam už nepřekrývá s další sekcí – vidíš celou nabídku"
+    "Šablony hlášení – jedním klikem předvyplníš scénář, úkony i kostru textu (karta Průběh)",
+    "Přehlednější kontrola před odesláním – nahoře vidíš, co ještě chybí",
+    "Kalkulačka: oblíbené balíčky přestupků – ulož si častou sadu a načti ji jedním klikem",
+    "Export hlášení do PDF (tlačítko PDF ve výstupu)"
   ],
   "files": [
     {
@@ -16,8 +19,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "2727d0ebc4a4ab2d9ae1ea3c861660a7eef100a372767de4281c5a451af42e9e",
-      "size": 21430
+      "sha256": "a392de817fcfdfdcb96aab5a19f798f82a48c59302952936cba2178c23b97267",
+      "size": 21419
     },
     {
       "path": "node_modules/@fontsource/inter/400.css",
@@ -681,18 +684,18 @@
     },
     {
       "path": "package.json",
-      "sha256": "4131993de66adec33023138ec19ea95af99e5b60e694450a535505d0c3f01570",
+      "sha256": "b7e05579ea6c5e4feba69f3e45e0352ca8b8ef57097edd438a43d4be06f8bba9",
       "size": 340
     },
     {
       "path": "preload.js",
-      "sha256": "69970d780892499e72f0bb97443f9080d480cabffe7b225e6aa9a95d0b994e92",
-      "size": 4779
+      "sha256": "fd51aad264911eb27886973b55fa172a2e51f7e2fafa60da7cde13bb142f9247",
+      "size": 4960
     },
     {
       "path": "src/calc.html",
-      "sha256": "48d8c62f52fbadce6d1c92a104aa7686277dda5b928840294ce2d2fa866e1289",
-      "size": 2067
+      "sha256": "6d789d7fd709339e9ff3fa4827ab896e95d0340ea151e7492ac024ceb98bbebe",
+      "size": 2114
     },
     {
       "path": "src/data/codes.js",
@@ -721,43 +724,43 @@
     },
     {
       "path": "src/js/app.js",
-      "sha256": "4cec2513fcbbdbabb4e77c790a5235f7a3065318233957cd0aaed7a5a4e3813a",
-      "size": 23228
+      "sha256": "f371f6fc8468948bfae2d274cd69c59dd263c6bcbfc868e71a5c60562a2b7c9f",
+      "size": 23177
     },
     {
       "path": "src/js/calc.js",
-      "sha256": "3ad20969e32399cc3724165bb8f68083a9f2d4e8e06445d1ad1bab7de5fa38f0",
-      "size": 11949
+      "sha256": "6bf4be4b33ed69d5e86c92a836ce3781e2ffb0ed2a4ac72500ea1de550ec2eba",
+      "size": 17333
     },
     {
       "path": "src/js/core.js",
-      "sha256": "ef85b9c06bee59f4c4289cb5af2532787d18c716e1cc778422f49ab24cbf7273",
-      "size": 45835
+      "sha256": "5f7b1df52dae90a356aab198c77a9830355d517c3063f8d481c4c12f76cea1f3",
+      "size": 44732
     },
     {
       "path": "src/js/pages.js",
-      "sha256": "96da2ddd0ae5aa6cf79fb621babd2210ae29d4c28c6fdaf36c6d318cba7acf63",
-      "size": 135325
+      "sha256": "871a2075b172f9be373e7eac0f0b88e7f1be7a4ccbbf6df1f62016f6461c9c09",
+      "size": 135078
     },
     {
       "path": "src/js/report.js",
-      "sha256": "945c9662c2233dc3b4abd4916bc9162d1141f55b484c70f08cd03946f3e89524",
-      "size": 88832
+      "sha256": "f1addae5af48c66bf443690fe2b6270889fea1f9ba93aa802608c441f666ebab",
+      "size": 97788
     },
     {
       "path": "src/js/web-shim.js",
-      "sha256": "a55fe74a56284d12603b1f5a4ad0babe8ee09bc1feb71a850c5965cf3340b452",
-      "size": 5058
+      "sha256": "bce10aec6c2555116d253083087a1464caab403b6a2d5eed210987d22c3ea495",
+      "size": 5097
     },
     {
       "path": "src/styles.css",
-      "sha256": "16d75b16507f1bbcb9f1a668096f7641cac1065667ad30f04632c55c714ed736",
-      "size": 51611
+      "sha256": "9f57eb3d52aba2ebb7f5514bde7e430af882d20305fd892ab8a1074c0d2f88c3",
+      "size": 53580
     },
     {
       "path": "zmeny.json",
-      "sha256": "bfc2e676d3ff4e22bd617dc92d49765efd74d843180fd275c1a66c1909333ca7",
-      "size": 1692
+      "sha256": "872c07001f3d59b376bdcd4a9ca8fe89acbf2797647ebc78f3091761ac343698",
+      "size": 2157
     }
   ]
 }

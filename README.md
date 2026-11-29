@@ -4,7 +4,10 @@ Pomocník pro MDT – LSPD (FiveM RP).
 
 Z této složky si aplikace stahuje **automatické aktualizace**. Celý program pro první instalaci je ZIP, který rozesílá správce.
 
-Aktuální verze: **1.2.5**
+Aktuální verze: **1.3.0**
 
 ## Co je nového
-- Oprava: při výběru policistů se seznam už nepřekrývá s další sekcí – vidíš celou nabídku
+- Šablony hlášení – jedním klikem předvyplníš scénář, úkony i kostru textu (karta Průběh)
+- Přehlednější kontrola před odesláním – nahoře vidíš, co ještě chybí
+- Kalkulačka: oblíbené balíčky přestupků – ulož si častou sadu a načti ji jedním klikem
+- Export hlášení do PDF (tlačítko PDF ve výstupu)
