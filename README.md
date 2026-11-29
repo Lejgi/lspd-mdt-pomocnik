@@ -4,10 +4,9 @@ Pomocník pro MDT – LSPD (FiveM RP).
 
 Z této složky si aplikace stahuje **automatické aktualizace**. Celý program pro první instalaci je ZIP, který rozesílá správce.
 
-Aktuální verze: **1.3.0**
+Aktuální verze: **1.3.1**
 
 ## Co je nového
-- Šablony hlášení – jedním klikem předvyplníš scénář, úkony i kostru textu (karta Průběh)
-- Přehlednější kontrola před odesláním – nahoře vidíš, co ještě chybí
-- Kalkulačka: oblíbené balíčky přestupků – ulož si častou sadu a načti ji jedním klikem
-- Export hlášení do PDF (tlačítko PDF ve výstupu)
+- Online Sbor – seznam policistů se stahuje ze serveru, takže máš vždy aktuální hodnosti, BN i nové kolegy bez čekání na aktualizaci
+- Sbor upravuje jen vedení (klíč správce v sekci Sbor → Správce); ostatní ho vidí a jen si vyberou, kdo jsou
+- Bez internetu se použije naposledy stažený Sbor

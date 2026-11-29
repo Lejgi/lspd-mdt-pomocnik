@@ -722,3 +722,13 @@ mark { background: rgba(245, 165, 36, 0.3); color: inherit; border-radius: 3px; 
 .cl-date { font-size: 11px; color: var(--muted); }
 .cl-notes { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; }
 .cl-notes li { font-size: 12.5px; color: var(--text2); line-height: 1.4; }
+
+/* ---------- Online Sbor ---------- */
+.sbor-status { display: flex; align-items: center; gap: 10px; margin: -4px 0 14px; padding: 10px 14px; border-radius: 12px; font-size: 12.5px; color: var(--muted); background: rgba(34, 197, 94, 0.07); border: 1px solid rgba(34, 197, 94, 0.25); }
+.sbor-status svg { width: 16px; height: 16px; color: var(--green); flex-shrink: 0; }
+.sbor-status > span:first-of-type { flex: 1; }
+.sbor-status.off { background: rgba(245, 165, 36, 0.07); border-color: rgba(245, 165, 36, 0.3); }
+.sbor-status.off svg { color: var(--amber); }
+.sbor-status.warn { background: rgba(91, 140, 255, 0.08); border-color: rgba(91, 140, 255, 0.35); }
+.sbor-status.warn svg { color: var(--blue2); }
+.table .inp[readonly] { background: transparent; border-color: transparent; cursor: default; }
