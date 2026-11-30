@@ -335,6 +335,10 @@ input[type='date']::-webkit-calendar-picker-indicator, input[type='time']::-webk
 .fixbar .btn.sm { gap: 6px; }
 .tmpl-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 12px; }
 .tmpl-bar .tmpl-lbl { font-size: 12px; color: var(--muted); margin-right: 2px; }
+.tt-miranda { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; line-height: 1.45; color: var(--text2); }
+.miranda-card { margin-bottom: 16px; }
+.miranda-list { display: flex; flex-direction: column; gap: 5px; font-size: 13.5px; line-height: 1.5; color: var(--text); }
+.miranda-list .mir-line { padding-left: 2px; }
 .pick-item { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
 .pick-item:hover, .pick-item.hl { background: rgba(91, 140, 255, 0.12); }
 .pick-item .pi-main { flex: 1; min-width: 0; font-size: 13px; }

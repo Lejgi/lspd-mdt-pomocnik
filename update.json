@@ -1,9 +1,7 @@
 {
   "version": "1.3.1",
   "notes": [
-    "Online Sbor – seznam policistů se stahuje ze serveru, takže máš vždy aktuální hodnosti, BN i nové kolegy bez čekání na aktualizaci",
-    "Sbor upravuje jen vedení (klíč správce v sekci Sbor → Správce); ostatní ho vidí a jen si vyberou, kdo jsou",
-    "Bez internetu se použije naposledy stažený Sbor"
+    "Mirandova práva (poučení podezřelého) na stránce Vysílačka – jedním klikem zkopíruješ"
   ],
   "files": [
     {
@@ -18,8 +16,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "7832ce87622f60e7224db30122f7dadcd246d8d85086966739431fdb6df869b8",
-      "size": 27911
+      "sha256": "4df4fe3fdefe0d525e0a3121d04e3b6d9287efc5bd05feb2148f9037da3c8ad4",
+      "size": 29298
     },
     {
       "path": "node_modules/@fontsource/inter/400.css",
@@ -688,8 +686,8 @@
     },
     {
       "path": "preload.js",
-      "sha256": "14bd3b8fccc7c3a649c4c7321a3cfb1f2696a78a38e10139af887a209bb8c30b",
-      "size": 5345
+      "sha256": "46084c22c134130dca82049c992ada0448e873d287b6496f560c42b1808c582e",
+      "size": 5227
     },
     {
       "path": "src/calc.html",
@@ -698,8 +696,8 @@
     },
     {
       "path": "src/data/codes.js",
-      "sha256": "9b03ba4ed8f9db92da930d1d3db7bb8e903888d233decc8c783d6d3267bcb5a8",
-      "size": 3174
+      "sha256": "8d0d696ad06c810d95e24e6ad414f3942b28721e90fe13be47347d7c65af8bd7",
+      "size": 3711
     },
     {
       "path": "src/data/guides.js",
@@ -723,43 +721,43 @@
     },
     {
       "path": "src/js/app.js",
-      "sha256": "fb6f490d3fbf7944162035023e984aaa271cdf422638bfb569ca15f2628a6541",
-      "size": 25239
+      "sha256": "f1b49f1cc95a7f8c08a1294589a8c93d3d5f6338bb3fb393866c0ab4637e8997",
+      "size": 24158
     },
     {
       "path": "src/js/calc.js",
-      "sha256": "b65f07997479cf55a1d087c83249e64316f4996ca9c53b6042cb70057428c7ad",
-      "size": 17806
+      "sha256": "e051cb5b69dc30ab8a1324e1ac79352dbd3f55b05c6520d7cff05c6f4991f367",
+      "size": 16808
     },
     {
       "path": "src/js/core.js",
-      "sha256": "c6ce948bb7e2b00f4251abcfa5712ece869ec959bb610e4f834c139cc33a81c1",
-      "size": 49291
+      "sha256": "b086c2a012e31ece11d0e173f0a0e0dc8d8cc7aca7789803b13add8e2898094a",
+      "size": 49494
     },
     {
       "path": "src/js/pages.js",
-      "sha256": "2881c9edc310d1cfcd97bdc7a741d5f4dcf0b03f5b515155e24945cb043324be",
-      "size": 147496
+      "sha256": "b657894c2dbbac8ea7ba928339c6ec437417da44698b3044a30f67b96466870c",
+      "size": 146850
     },
     {
       "path": "src/js/report.js",
-      "sha256": "d03396da37ae912749e828e6d33672a2db1d0a5e5ddb259a1eeabbce55fa0f74",
-      "size": 97361
+      "sha256": "62d0b7bd4c20288882da6c52010f9de90e9a5df1255de5ededfbed560429586c",
+      "size": 96711
     },
     {
       "path": "src/js/web-shim.js",
-      "sha256": "fb4cc28af853947a8fc6328a2608990ed5768b4b67d4a31043ce3e61da26f02f",
-      "size": 5142
+      "sha256": "2824a1a3ea635b6975f4c1916f7cc5a6971529897dc1fa13e1b8ab730b8c1912",
+      "size": 5207
     },
     {
       "path": "src/styles.css",
-      "sha256": "e65c3181416fc69d7456c0b01fbf6d1f8dfeb19bad7da42a2aad655e952384e8",
-      "size": 54395
+      "sha256": "73398e659bf35a596bb8529814d9dd5c598a5b16a9a31559db4b456af73bac2a",
+      "size": 54733
     },
     {
       "path": "zmeny.json",
-      "sha256": "2b90dbef0b810036057c852b9366d0f110d463a976129f5067c4c5cb544c210e",
-      "size": 2502
+      "sha256": "a2d067a20075858dde26f0b825ff580c2cb4fcff5f9f6b33d0cdf12f0653f7b3",
+      "size": 2777
     }
   ]
 }

@@ -81,4 +81,14 @@
     { key: 'terms', title: 'Pojmy', items: TERMS },
   ];
   window.MDT.HOT_CODES = HOT;
+  // Mirandova práva (poučení podezřelého) – přesně jak je zadané.
+  window.MDT.MIRANDA = [
+    '0. Máte právo nevypovídat.',
+    '1. Cokoliv řeknete, může být u soudu použito proti Vám.',
+    '2. Máte právo na advokáta.',
+    '3. Pokud si advokáta nemůžete dovolit, bude Vám státem přidělen.',
+    '4. Máte právo ho vedle sebe mít počas výslechu.',
+    '5. Pokud se rozhodnete vypovídat bez jeho přítomnosti, máte právo kdykoliv přestat vypovídat.',
+    '6. Rozuměl jste svým právům?',
+  ];
 })();
