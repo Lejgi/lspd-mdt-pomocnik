@@ -1,7 +1,9 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "notes": [
-    "Mirandova práva (poučení podezřelého) na stránce Vysílačka – jedním klikem zkopíruješ"
+    "Zcela nový vzhled – neonový „velín\"",
+    "Nová úvodní Nástěnka s dlaždicemi na rychlé akce",
+    "Přehlednější menu: Akce / Evidence / Příručka / Systém"
   ],
   "files": [
     {
@@ -16,8 +18,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "4df4fe3fdefe0d525e0a3121d04e3b6d9287efc5bd05feb2148f9037da3c8ad4",
-      "size": 29298
+      "sha256": "fd9f44176edfa183e889ba6d937b58a2659ef25da5b549adc6acca6af4c04ddd",
+      "size": 28680
     },
     {
       "path": "node_modules/@fontsource/inter/400.css",
@@ -681,13 +683,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "6a95761f813b22e40311d10c113b94daa041cc981a6d9ddbbe6a5b76a8503d40",
+      "sha256": "930adf69b721ac7057d0a5a9d1ca394122461f38dc630934f849617b01a8e355",
       "size": 340
     },
     {
       "path": "preload.js",
-      "sha256": "46084c22c134130dca82049c992ada0448e873d287b6496f560c42b1808c582e",
-      "size": 5227
+      "sha256": "dbcd3d331b4cd9f4401a4095506d22f58d6de99066ff378a35a5b68cd728f9bb",
+      "size": 5557
     },
     {
       "path": "src/calc.html",
@@ -721,43 +723,43 @@
     },
     {
       "path": "src/js/app.js",
-      "sha256": "f1b49f1cc95a7f8c08a1294589a8c93d3d5f6338bb3fb393866c0ab4637e8997",
-      "size": 24158
+      "sha256": "1524aab5c5f02c9c08bd9e90887e219dc1da027fe0408222743cb3be09bcf024",
+      "size": 32564
     },
     {
       "path": "src/js/calc.js",
-      "sha256": "e051cb5b69dc30ab8a1324e1ac79352dbd3f55b05c6520d7cff05c6f4991f367",
-      "size": 16808
+      "sha256": "e7314e639a5e2dec02c759ba69d4930bc01335235cc17e275dd04ec230238b6b",
+      "size": 18092
     },
     {
       "path": "src/js/core.js",
-      "sha256": "b086c2a012e31ece11d0e173f0a0e0dc8d8cc7aca7789803b13add8e2898094a",
-      "size": 49494
+      "sha256": "f63f323c506cb38660f67fb13e928a7be6c72b51afcb94fce951acfd0e08ab3f",
+      "size": 50306
     },
     {
       "path": "src/js/pages.js",
-      "sha256": "b657894c2dbbac8ea7ba928339c6ec437417da44698b3044a30f67b96466870c",
-      "size": 146850
+      "sha256": "ae8d362077765b23904c28637503656ae63fab1b5ec35cdbe3c5ef754a714919",
+      "size": 149863
     },
     {
       "path": "src/js/report.js",
-      "sha256": "62d0b7bd4c20288882da6c52010f9de90e9a5df1255de5ededfbed560429586c",
-      "size": 96711
+      "sha256": "8a1d5aa8a83d281c1fa476e419f557a9927a13fc00ab7924ad27e43f005d11e7",
+      "size": 96771
     },
     {
       "path": "src/js/web-shim.js",
-      "sha256": "2824a1a3ea635b6975f4c1916f7cc5a6971529897dc1fa13e1b8ab730b8c1912",
-      "size": 5207
+      "sha256": "c9e95abf9fe90e9696244fa360a9a34ef6c42ad7731347dc13aacf118b8ca8d4",
+      "size": 4969
     },
     {
       "path": "src/styles.css",
-      "sha256": "73398e659bf35a596bb8529814d9dd5c598a5b16a9a31559db4b456af73bac2a",
-      "size": 54733
+      "sha256": "a4751fcb91aa9fee4641377629f0e67dc1351091e8f81b702e340755b05ffcb3",
+      "size": 58893
     },
     {
       "path": "zmeny.json",
-      "sha256": "a2d067a20075858dde26f0b825ff580c2cb4fcff5f9f6b33d0cdf12f0653f7b3",
-      "size": 2777
+      "sha256": "0a54bba9442da4853bd7875805348af55bb78243785df92c4704aaab1bc8ec06",
+      "size": 3055
     }
   ]
 }
