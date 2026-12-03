@@ -1,9 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "notes": [
-    "Zcela nový vzhled – neonový „velín\"",
-    "Nová úvodní Nástěnka s dlaždicemi na rychlé akce",
-    "Přehlednější menu: Akce / Evidence / Příručka / Systém"
+    "Doplněné desítkové kódy do Vysílačky (10-27, 10-28, 10-29, 10-52, 10-66, 10-90)"
   ],
   "files": [
     {
@@ -18,8 +16,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "fd9f44176edfa183e889ba6d937b58a2659ef25da5b549adc6acca6af4c04ddd",
-      "size": 28680
+      "sha256": "7337bfc3920fc4c18ecc47e84c43236fca55527020ab910ddc728d3a2a09b4ea",
+      "size": 28307
     },
     {
       "path": "node_modules/@fontsource/inter/400.css",
@@ -683,13 +681,13 @@
     },
     {
       "path": "package.json",
-      "sha256": "930adf69b721ac7057d0a5a9d1ca394122461f38dc630934f849617b01a8e355",
+      "sha256": "8d7dddf26cf0492eec30167763935b7af463beb245b7986ec89f895b0aec1d07",
       "size": 340
     },
     {
       "path": "preload.js",
-      "sha256": "dbcd3d331b4cd9f4401a4095506d22f58d6de99066ff378a35a5b68cd728f9bb",
-      "size": 5557
+      "sha256": "270dc76d7b2801d6ceaf6ad28a0ec9f157d12ba74c8cbb9edafdf41bde9dcdb0",
+      "size": 5465
     },
     {
       "path": "src/calc.html",
@@ -698,8 +696,8 @@
     },
     {
       "path": "src/data/codes.js",
-      "sha256": "8d0d696ad06c810d95e24e6ad414f3942b28721e90fe13be47347d7c65af8bd7",
-      "size": 3711
+      "sha256": "c0bb922e324507a3a9d0de392da718c16d3ddeb388bc55e5a011689b682b0943",
+      "size": 3927
     },
     {
       "path": "src/data/guides.js",
@@ -723,33 +721,33 @@
     },
     {
       "path": "src/js/app.js",
-      "sha256": "1524aab5c5f02c9c08bd9e90887e219dc1da027fe0408222743cb3be09bcf024",
-      "size": 32564
+      "sha256": "7d13446201c59291d9e3b4110f481a917ddf2a2681a869b6d10bca07bc29118e",
+      "size": 32623
     },
     {
       "path": "src/js/calc.js",
-      "sha256": "e7314e639a5e2dec02c759ba69d4930bc01335235cc17e275dd04ec230238b6b",
-      "size": 18092
+      "sha256": "e15698b7303f52641d64a6ec941ece9762c4144a1a12bec5b11072012a0d518e",
+      "size": 17011
     },
     {
       "path": "src/js/core.js",
-      "sha256": "f63f323c506cb38660f67fb13e928a7be6c72b51afcb94fce951acfd0e08ab3f",
-      "size": 50306
+      "sha256": "7d30fe9d1e86b1b59868196e8fd8c8b54043e859d9e05ce7c39498527abe6a8e",
+      "size": 49246
     },
     {
       "path": "src/js/pages.js",
-      "sha256": "ae8d362077765b23904c28637503656ae63fab1b5ec35cdbe3c5ef754a714919",
-      "size": 149863
+      "sha256": "2d840b8a7e30a59cf96cfd289ba57752dcb20ed2be2b1e9ca974f8e4cb176ba1",
+      "size": 150222
     },
     {
       "path": "src/js/report.js",
-      "sha256": "8a1d5aa8a83d281c1fa476e419f557a9927a13fc00ab7924ad27e43f005d11e7",
-      "size": 96771
+      "sha256": "c136f070aa49fc3501a18b3ceba6398d1cd1b6b44325d245092962bb2af59fe4",
+      "size": 97781
     },
     {
       "path": "src/js/web-shim.js",
-      "sha256": "c9e95abf9fe90e9696244fa360a9a34ef6c42ad7731347dc13aacf118b8ca8d4",
-      "size": 4969
+      "sha256": "a0c8361646b980b43078d6abcf8164b57616b6bce766c2218bec35b5de64cc4e",
+      "size": 4954
     },
     {
       "path": "src/styles.css",
@@ -758,8 +756,8 @@
     },
     {
       "path": "zmeny.json",
-      "sha256": "0a54bba9442da4853bd7875805348af55bb78243785df92c4704aaab1bc8ec06",
-      "size": 3055
+      "sha256": "22a28379f26bca18a41c77962494d0a95201285b4e5ce7aef2d4dc970a837d63",
+      "size": 3237
     }
   ]
 }
